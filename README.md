@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.jpg" width="100%" alt="Mattia Ferro, founder of Luxury Camp at Union Lido and creator of the Ferro Index: hospitality, marketing and digital. Sunset on the Venetian lagoon." /></p>
+
 # Mattia Ferro
 
 Founder of Luxury Camp at Union Lido and creator of the Ferro Index.
@@ -7,9 +9,15 @@ I build brands people trust enough to pay more for, and the tools that show whet
 
 ## What I have built
 
-- **Luxury Camp at Union Lido**, near Venice. A luxury brand built inside a campsite, with stays from over €1,000 a night and guests from all over the world. I have run it since 2018. Forbes Italia called it "the first Italian five-star property of its kind" (July 2025). [luxurycamp.it](https://www.luxurycamp.it)
-- **[Ferro Index](https://index.mattiaferro.com)**, a test that tells you whether a hotel is truly luxury without reading a single review. 23 questions on observable facts, a score from 0 to 100, an open method under Creative Commons.
-- **[mattiaferro.com](https://mattiaferro.com)**, where I write about positioning, perceived value and premium pricing.
+<p>
+<a href="https://www.luxurycamp.it"><img src="assets/scheda-luxury-camp.jpg" width="32%" alt="Luxury Camp at Union Lido: a luxury brand built inside a campsite near Venice" /></a>
+<a href="https://index.mattiaferro.com"><img src="assets/scheda-ferro-index.jpg" width="32%" alt="Ferro Index: is this hotel truly luxury? 23 questions on observable facts" /></a>
+<a href="https://mattiaferro.com"><img src="assets/scheda-mattiaferro-com.jpg" width="32%" alt="mattiaferro.com: writing on positioning, perceived value and premium pricing" /></a>
+</p>
+
+- **Luxury Camp at Union Lido**, near Venice. A luxury brand built inside a campsite, with stays from over €1,000 a night and guests from all over the world. I have run it since 2018. Forbes Italia called it "the first Italian five-star property of its kind" (July 2025).
+- **Ferro Index**, a test that tells you whether a hotel is truly luxury without reading a single review. 23 questions on observable facts, a score from 0 to 100, an open method under Creative Commons.
+- **mattiaferro.com**, where I write about positioning, perceived value and premium pricing.
 
 ## How I can help
 
